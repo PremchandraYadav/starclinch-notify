@@ -2,6 +2,19 @@
 
 Full-stack notification control plane for the Starclinch backend assignment.
 
+## Submission
+
+| Item | Link / details |
+| --- | --- |
+| GitHub repo | https://github.com/PremchandraYadav/starclinch-notify |
+| Admin login | `admin` / `admin1234` |
+| Demo user | `demo` / `demo1234` |
+| Triggers built | `login`, `logout`, `inactive_1d`, `inactive_1w`, `password_reset` |
+| Channels | WhatsApp (Meta sandbox), Email (Resend), Web Push (OneSignal) |
+| Live backend (Render) | _add after deploy_ |
+| Live frontend (Vercel) | _add after deploy_ |
+| Walkthrough video | _add Loom / Drive / YouTube unlisted link_ |
+
 Admins manage **triggers × channels** from one table. When something happens on the site (login, logout, inactive user, password reset), the backend sends on **WhatsApp**, **Email**, and **Web Push** using the templates stored in that table — not by opening Meta / Postmark / OneSignal dashboards.
 
 | Layer | Stack | Deploy target |
